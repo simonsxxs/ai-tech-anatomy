@@ -63,7 +63,7 @@
 
 为什么要"照着一个系统原样重做一遍"？这篇教程用普通人能懂的方式讲清复刻的完整方法论：动态 + 静态双轨逆向为什么孤证不立、每页"五件套"证据链怎么建、代码相似度为什么必须压到 40% 以下、建造与审查为什么必须分离、收官时的全站逐按钮盘点怎么数。并介绍配套开源工具「系统 1:1 复刻」skill：环境自检、项目骨架、端到端自检、相似度审查四件套，clone 即用。文末附完整版仓库与科普版获取指引。
 
-- 🟢 [在线阅读](./教程/03-系统1比1复刻方法论与工具/README.md) ｜ [GitHub 完整版](https://github.com/simonsxxs/system-1to1-replica) ｜ [Gitee 镜像](https://gitee.com/simonsxx/system-1to1-replica)
+- 🟢 [在线阅读](./教程/03-系统1比1复刻方法论与工具/README.md) ｜ [GitHub 完整版](https://github.com/simonsxxs/reverse-system-replica-engineer) ｜ [Gitee 镜像](https://gitee.com/simonsxx/reverse-system-replica-engineer)
 - 🎯 适合：想系统化改造老系统 / 对标竞品 / 做技术迁移的团队，以及对"AI 大工程怎么管质量"好奇的所有人
 
 ### 04 · 双 Agent 协作实战教程（18 页）
@@ -102,7 +102,7 @@
 **完整实战、不是概述**：从一个 113MB 官方安装包出发，到改出免卡密自用版的每一步都有实录——不碰原作者服务器、不改原厂核心代码、不伪造签名，「摸清接口 → 做替身模块 → 换包装」三步让软件在本机永久免激活。全程 11 小时 17 分双 AI 会话实战记录：静态侦察、动态探针四轮迭代、挂钩观察、渲染层契约对账、替身模块编写、字节码编译、asar 完整性大坑、版本错位与数据隔离、NSIS 安装包；30+ 踩坑实录（每个含错误原文与解法）。
 
 - 🤖 附带 7 段可直接复用的 Agent 提示词，可丢给任何 AI 工具照做。
-- 🔒 内容敏感，不公开发布。教程存放在私有仓库 [tech-anatomy-private（GitHub）](https://github.com/simonsxxs/tech-anatomy-private) ｜ [Gitee 镜像](https://gitee.com/simonsxx/tech-anatomy-private)：私有仓库未授权访问会 404，看不到是正常现象；**想获取请直接联系署名作者**（微信交流群 `simonsxxs`，或 GitHub / Gitee 主页私信）。
+- 🔒 内容敏感，不公开发布。教程存放在 `tech-anatomy-private` *（内部归档/私有仓）*；**想获取请直接联系署名作者**（微信交流群 `simonsxxs`，或 GitHub / Gitee 主页私信）。
 - ⚖️ 边界提示：仅限对自己合法拥有的软件做自用改造；不用于破解分发，不伪造签名。
 
 <a id="dsh-enterprise-blueprint"></a>
@@ -121,7 +121,7 @@
 
 **完整内容不在本公开仓库发布。需要了解方案或获取资料，请联系作者 simon：微信 `simonsxxs`，备注「DSH 蓝图 + 业务场景」。**
 
-私有存档：[GitHub](https://github.com/simonsxxs/dsh-enterprise-agent-blueprint) ｜ [Gitee](https://gitee.com/simonsxx/dsh-enterprise-agent-blueprint)。未获授权时链接不可见，请联系作者了解获取方式。
+私有存档：`dsh-enterprise-agent-blueprint` *（内部归档/私有仓）*，请联系作者了解获取方式。
 
 当前为方案设计与局部核实，企业平台尚未完成开发、联调或生产验收。
 
@@ -160,7 +160,7 @@
 | [electron-licensing-insights](https://github.com/simonsxxs/electron-licensing-insights) | Electron 软件授权机制深度解析（纯原理科普） |
 | [jianghushuo-skill](https://github.com/simonsxxs/jianghushuo-skill) | 姜胡说思维框架 Skill（可运行认知操作系统） |
 | [GEO-CN](https://github.com/simonsxxs/GEO-CN) | 国内 AI 搜索可见性（GEO）审计 |
-| [sai-laoshi](https://github.com/simonsxxs/sai-laoshi) | 赛老师：会成长的思维陪伴顾问 Skill |
+| `sai-laoshi` *（内部归档/私有仓）* | 赛老师：会成长的思维陪伴顾问 Skill |
 | [boss-auto-apply](https://github.com/simonsxxs/boss-auto-apply) | BOSS直聘自动化投递工具 |
 
 ## 🧭 阅读建议
@@ -184,6 +184,8 @@
 
 - 微信交流群：`simonsxxs`
 - 个人网站：https://simonsxx.com
+- 沙鸥AI 官网：https://shaouai.com
+- AI 聚合平台：https://aiapio.com
 - GitHub：https://github.com/simonsxxs
 - Gitee：https://gitee.com/simonsxx
 
